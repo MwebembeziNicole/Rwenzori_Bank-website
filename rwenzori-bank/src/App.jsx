@@ -3,6 +3,7 @@ import Hero from './components/Hero';
 import Services from './components/Services';
 import WhyChooseUs from './components/WhyChooseUs';
 import DigitalBanking from './components/DigitalBanking';
+import AboutUs from './components/Aboutus';
 
 function App() {
   return (
@@ -13,7 +14,8 @@ function App() {
         <Hero />
         <Services />
         <WhyChooseUs />
-        <DigitalBanking />  
+        <DigitalBanking /> 
+        <AboutUs />  
       </main>
     </>
   );
