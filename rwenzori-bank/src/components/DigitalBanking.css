@@ -1,0 +1,269 @@
+/* ========================================
+   DIGITAL BANKING SECTION
+======================================== */
+
+.digital-banking {
+  width: 100%;
+  padding: 100px 6%;
+  background-color: #F7F3EC;
+}
+
+.digital-banking__container {
+  width: 100%;
+  max-width: 1440px;
+  min-height: 650px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+
+  background-color: #0E2747;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* ========================================
+   TEXT CONTENT
+======================================== */
+
+.digital-banking__content {
+  padding: 65px 55px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.digital-banking__eyebrow {
+  margin: 0 0 18px;
+
+  color: #F2B705;
+  font-family: 'Manrope', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.digital-banking__content h2 {
+  margin: 0 0 20px;
+
+  color: #F7F3EC;
+  font-family: 'Fraunces', serif;
+  font-size: clamp(45px, 4.5vw, 62px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -1.8px;
+}
+
+.digital-banking__intro {
+  max-width: 500px;
+  margin: 0 0 30px;
+
+  color: #F7F3EC;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ========================================
+   DIGITAL BANKING FEATURES
+======================================== */
+
+.digital-banking__features {
+  display: flex;
+  flex-direction: column;
+}
+
+.digital-banking__feature {
+  display: grid;
+  grid-template-columns: 35px 1fr;
+  gap: 13px;
+
+  padding: 17px 0;
+
+  border-top: 1px solid rgba(247, 243, 236, 0.2);
+}
+
+.digital-banking__number {
+  color: #F2B705;
+  font-family: 'Manrope', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.digital-banking__feature h3 {
+  margin: 0 0 6px;
+
+  color: #FFFFFF;
+  font-family: 'Fraunces', serif;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.digital-banking__feature p {
+  max-width: 420px;
+  margin: 0;
+
+  color: #F7F3EC;
+  font-family: 'Manrope', sans-serif;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   BUTTON
+======================================== */
+
+.digital-banking__button {
+  width: fit-content;
+  margin-top: 28px;
+  padding: 14px 21px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+
+  background-color: #F2B705;
+  color: #0E2747;
+
+  border-radius: 4px;
+
+  font-family: 'Manrope', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition: background-color 250ms ease;
+}
+
+.digital-banking__button:hover {
+  background-color: #FFFFFF;
+}
+
+/* ========================================
+   IMAGE
+======================================== */
+
+.digital-banking__visual {
+  position: relative;
+  min-height: 650px;
+  overflow: hidden;
+}
+
+.digital-banking__visual img {
+  width: 100%;
+  height: 100%;
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 400ms ease;
+}
+
+.digital-banking__visual:hover img {
+  transform: scale(1.04);
+}
+
+/* Image caption */
+.digital-banking__image-label {
+  position: absolute;
+  left: 25px;
+  bottom: 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 13px 17px;
+
+  background-color: #F7F3EC;
+  color: #0E2747;
+
+  border-radius: 4px;
+
+  font-family: 'Manrope', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.digital-banking__image-dot {
+  width: 8px;
+  height: 8px;
+
+  background-color: #3F5B3A;
+  border-radius: 50%;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1024px) {
+  .digital-banking__container {
+    grid-template-columns: 1fr 0.8fr;
+  }
+
+  .digital-banking__content {
+    padding: 45px 30px;
+  }
+
+  .digital-banking__visual {
+    min-height: 650px;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+  .digital-banking {
+    padding: 75px 6% 85px;
+  }
+
+  .digital-banking__container {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .digital-banking__content {
+    padding: 40px 25px;
+  }
+
+  .digital-banking__content h2 {
+    font-size: 44px;
+  }
+
+  .digital-banking__intro {
+    font-size: 13px;
+  }
+
+  .digital-banking__visual {
+    min-height: 380px;
+    height: 380px;
+  }
+
+  .digital-banking__feature {
+    padding: 15px 0;
+  }
+
+  .digital-banking__button {
+    margin-top: 22px;
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .digital-banking__button,
+  .digital-banking__visual img {
+    transition: none;
+  }
+
+  .digital-banking__visual:hover img {
+    transform: none;
+  }
+}
