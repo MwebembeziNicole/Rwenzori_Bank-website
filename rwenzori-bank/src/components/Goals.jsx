@@ -7,7 +7,7 @@ const goals = [
     title: 'Save for tomorrow',
     description:
       'Build your savings and prepare for the things that matter most.',
-    linkText: 'Learn more about savings',
+    
     link: '/personal-banking',
     image: '/images/goal-save.jpg',
     imageAlt: 'Person putting money aside for future savings.',
@@ -18,7 +18,7 @@ const goals = [
     title: 'Pay school fees',
     description:
       'Plan ahead for school fees and keep your children’s education on track.',
-    linkText: 'Learn more about school fees',
+    
     link: '/personal-banking',
     image: '/images/goal-fees.jpg',
     imageAlt: 'Parent preparing to pay school fees.',
@@ -29,7 +29,7 @@ const goals = [
     title: 'Grow my business',
     description:
       'Get the financial support you need to manage stock and grow your business.',
-    linkText: 'Learn more about business loans',
+    
     link: '/loans',
     image: '/images/goal-business.jpg',
     imageAlt: 'Small business owner serving a customer.',
@@ -40,7 +40,7 @@ const goals = [
     title: 'Farm through every season',
     description:
       'Get support for farm inputs, workers and the next planting season.',
-    linkText: 'Learn more about Mavuno Agri Loan',
+    
     link: '/loans',
     image: '/images/goal-farm.jpg',
     imageAlt: 'Ugandan farmer working in a green agricultural field.',
@@ -67,7 +67,7 @@ function GoalCard({ goal }) {
 
         <Link to={goal.link} className="goal-card__link">
           {goal.linkText}
-          <span aria-hidden="true">→</span>
+          
         </Link>
       </div>
     </article>

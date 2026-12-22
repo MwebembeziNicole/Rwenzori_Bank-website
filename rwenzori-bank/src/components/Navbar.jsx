@@ -52,7 +52,7 @@ function Navbar() {
         </div>
 
         {/* Internet Banking */}
-        <a href="#internet-banking" className="navbar__internet-banking">
+        <a href="/login" className="navbar__internet-banking">
           <svg
             width="17"
             height="17"
