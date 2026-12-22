@@ -756,3 +756,58 @@
     animation: none;
   }
 }
+
+/* ========================================
+   PHONE COLOURS: match the login and dashboard
+======================================== */
+
+.digital-banking {
+  --app-bg: #111827;
+  --app-surface: #1F2937;
+  --app-text: #F9FAFB;
+  --app-muted: #9CA3AF;
+}
+
+.phone-app__logo,
+.phone-quick button span,
+.phone-transactions__row > span {
+  color: #FFFFFF;
+  background: #C2410C;
+}
+
+.phone-app__bell span {
+  background: #FB923C;
+}
+
+.phone-balance {
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #C2410C, #D9560F);
+}
+
+.phone-balance__top button {
+  color: #FFFFFF;
+}
+
+.phone-balance__top button:focus-visible {
+  outline-color: #FFFFFF;
+}
+
+.phone-balance__bottom {
+  border-top-color: rgba(255, 255, 255, 0.3);
+}
+
+.phone-activity__heading span,
+.phone-transaction__icon,
+.phone-tabs__item.active,
+.phone-transactions__header span,
+.phone-chart__title strong {
+  color: #FB923C;
+}
+
+.phone-tabs {
+  background: #1F2937;
+}
+
+.phone-chart__column div {
+  background: #FB923C;
+}
