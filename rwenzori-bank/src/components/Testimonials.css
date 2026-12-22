@@ -1,4 +1,6 @@
-/* TESTIMONIALS SECTION */
+/* ========================================
+   TESTIMONIALS SECTION
+======================================== */
 
 .testimonials {
   width: 100%;
@@ -19,7 +21,9 @@
   margin: 0 auto;
 }
 
-/* HEADER */
+/* ========================================
+   HEADER
+======================================== */
 
 .testimonials__header {
   display: flex;
@@ -57,7 +61,9 @@
   line-height: 1.9;
 }
 
-/* THREE-CARD GRID */
+/* ========================================
+   THREE-CARD GRID
+======================================== */
 
 .testimonials__grid {
   display: grid;
@@ -66,7 +72,9 @@
   gap: 22px;
 }
 
-/* CARD */
+/* ========================================
+   TESTIMONIAL CARD
+======================================== */
 
 .testimonial-card {
   min-width: 0;
@@ -76,14 +84,19 @@
   background-color: #F7F3EC;
   border-radius: 14px;
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
-  transition: transform 250ms ease;
+  transition:
+    transform 250ms ease,
+    box-shadow 250ms ease;
 }
 
 .testimonial-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
 }
 
-/* CUSTOMER */
+/* ========================================
+   CUSTOMER INFORMATION
+======================================== */
 
 .testimonial-card__header {
   display: flex;
@@ -107,6 +120,10 @@
   font-weight: 600;
 }
 
+.testimonial-card__identity {
+  min-width: 0;
+}
+
 .testimonial-card__identity h3 {
   margin: 0 0 4px;
   color: #0E2747;
@@ -122,7 +139,9 @@
   font-size: 11px;
 }
 
-/* QUOTE */
+/* ========================================
+   TESTIMONIAL QUOTE
+======================================== */
 
 .testimonial-card__quote {
   margin: 0 0 25px;
@@ -132,7 +151,9 @@
   line-height: 1.9;
 }
 
-/* FOOTER */
+/* ========================================
+   CARD FOOTER
+======================================== */
 
 .testimonial-card__footer {
   display: flex;
@@ -144,6 +165,10 @@
   padding-top: 18px;
   border-top: 1px solid rgba(14, 39, 71, 0.12);
 }
+
+/* ========================================
+   STAR RATINGS
+======================================== */
 
 .testimonial-card__rating {
   display: flex;
@@ -162,6 +187,10 @@
   color: #C9C3B8;
 }
 
+/* ========================================
+   PRODUCT LABEL
+======================================== */
+
 .testimonial-card__product {
   padding: 7px 11px;
   background-color: rgba(63, 91, 58, 0.1);
@@ -172,7 +201,9 @@
   font-weight: 800;
 }
 
-/* DISCLAIMER */
+/* ========================================
+   DISCLAIMER
+======================================== */
 
 .testimonials__disclaimer {
   margin: 25px 0 0;
@@ -182,7 +213,9 @@
   text-align: right;
 }
 
-/* TABLET */
+/* ========================================
+   TABLET
+======================================== */
 
 @media (max-width: 1024px) {
   .testimonials__grid {
@@ -194,7 +227,9 @@
   }
 }
 
-/* MOBILE */
+/* ========================================
+   MOBILE
+======================================== */
 
 @media (max-width: 600px) {
   .testimonials {
@@ -212,6 +247,10 @@
     font-size: 42px;
   }
 
+  .testimonials__header > p {
+    font-size: 13px;
+  }
+
   .testimonials__grid {
     grid-template-columns: 1fr;
     gap: 16px;
@@ -223,5 +262,20 @@
 
   .testimonials__disclaimer {
     text-align: left;
+    line-height: 1.7;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-card {
+    transition: none;
+  }
+
+  .testimonial-card:hover {
+    transform: none;
   }
 }

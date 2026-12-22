@@ -23,13 +23,11 @@
 
 .digital-banking__panel {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: 50px;
-
   padding: 65px 55px;
   overflow: hidden;
-
   background: #FFFFFF;
   border-radius: 28px;
 }
@@ -39,13 +37,13 @@
 ======================================== */
 
 .digital-banking__content {
+  min-width: 0;
   max-width: 560px;
 }
 
 .digital-banking__eyebrow {
   display: inline-block;
   margin-bottom: 15px;
-
   color: #B88A00;
   font-family: 'Manrope', sans-serif;
   font-size: 11px;
@@ -55,7 +53,6 @@
 
 .digital-banking__content h2 {
   margin: 0 0 18px;
-
   color: #0E2747;
   font-family: 'Fraunces', serif;
   font-size: clamp(38px, 4vw, 54px);
@@ -66,7 +63,6 @@
 .digital-banking__intro {
   max-width: 490px;
   margin: 0 0 30px;
-
   color: #3A3A3A;
   font-family: 'Manrope', sans-serif;
   font-size: 13px;
@@ -88,16 +84,12 @@
   display: flex;
   align-items: center;
   gap: 13px;
-
   min-height: 65px;
   padding: 12px 15px;
-
   background: #FFFFFF;
   border: 1px solid rgba(14, 39, 71, 0.07);
   border-radius: 13px;
-
   box-shadow: 0 4px 13px rgba(14, 39, 71, 0.06);
-
   color: #0E2747;
   font-family: 'Manrope', sans-serif;
   font-size: 11px;
@@ -108,11 +100,9 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 38px;
   height: 38px;
   flex-shrink: 0;
-
   color: #0E2747;
   background: #F2B705;
   border-radius: 50%;
@@ -124,9 +114,8 @@
 
 .digital-banking__features {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 13px 18px;
-
   margin: 0 0 28px;
   padding: 0;
   list-style: none;
@@ -136,7 +125,6 @@
   display: flex;
   align-items: flex-start;
   gap: 8px;
-
   color: #3A3A3A;
   font-family: 'Manrope', sans-serif;
   font-size: 10px;
@@ -147,11 +135,9 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 18px;
   height: 18px;
   flex-shrink: 0;
-
   color: #FFFFFF;
   background: #3F5B3A;
   border-radius: 50%;
@@ -172,10 +158,8 @@
   display: flex;
   align-items: center;
   gap: 10px;
-
   min-width: 145px;
   padding: 10px 14px;
-
   color: #FFFFFF;
   background: #0E2747;
   border-radius: 9px;
@@ -202,9 +186,7 @@
   display: flex;
   align-items: center;
   gap: 9px;
-
   margin-bottom: 18px;
-
   color: #3F5B3A;
   font-family: 'Manrope', sans-serif;
   font-size: 11px;
@@ -215,13 +197,11 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-
   color: #3F5B3A;
   font-family: 'Manrope', sans-serif;
   font-size: 12px;
   font-weight: 800;
   text-decoration: none;
-
   transition: gap 250ms ease;
 }
 
@@ -238,7 +218,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
+  min-width: 0;
   min-height: 690px;
 }
 
@@ -247,11 +227,16 @@
   width: 280px;
   height: 590px;
   padding: 8px;
-
-  background: linear-gradient(135deg, #555, #080808 35%, #292929 70%, #080808);
+  flex-shrink: 0;
+  background: linear-gradient(
+    135deg,
+    #555,
+    #080808 35%,
+    #292929 70%,
+    #080808
+  );
   border: 2px solid #686868;
   border-radius: 45px;
-
   box-shadow:
     0 35px 65px rgba(0, 0, 0, 0.28),
     inset 0 0 0 2px #111;
@@ -277,7 +262,6 @@
   width: 100%;
   height: 100%;
   overflow: hidden;
-
   background: var(--app-bg, #0E2747);
   border-radius: 36px;
 }
@@ -288,7 +272,6 @@
   inset: 0;
   z-index: 5;
   pointer-events: none;
-
   background: linear-gradient(
     115deg,
     rgba(255, 255, 255, 0.09),
@@ -303,11 +286,9 @@
   top: 8px;
   left: 50%;
   z-index: 10;
-
   width: 85px;
   height: 22px;
   transform: translateX(-50%);
-
   background: #000000;
   border-radius: 20px;
 }
@@ -339,10 +320,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-
   height: 42px;
   padding: 8px 17px 0;
-
   color: var(--app-text, #F7F3EC);
   font-family: 'Manrope', sans-serif;
   font-size: 10px;
@@ -359,11 +338,9 @@
   position: relative;
   display: flex;
   align-items: center;
-
   width: 18px;
   height: 9px;
   padding: 1px;
-
   border: 1px solid currentColor;
   border-radius: 2px;
 }
@@ -392,7 +369,6 @@
   position: relative;
   height: calc(100% - 42px);
   padding: 8px 13px 0;
-
   color: var(--app-text, #F7F3EC);
   font-family: 'Manrope', sans-serif;
 }
@@ -414,14 +390,11 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 34px;
   height: 34px;
-
   color: #0E2747;
   background: #F2B705;
   border-radius: 50%;
-
   font-family: 'Fraunces', serif;
   font-size: 19px;
   font-weight: 700;
@@ -447,10 +420,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 33px;
   height: 33px;
-
   color: var(--app-text);
   background: var(--app-surface, #16325A);
   border: 0;
@@ -461,10 +432,8 @@
   position: absolute;
   top: 6px;
   right: 7px;
-
   width: 7px;
   height: 7px;
-
   background: #F27B21;
   border-radius: 50%;
 }
@@ -476,9 +445,13 @@
 .phone-balance {
   padding: 14px;
   margin-bottom: 16px;
-
   color: #0E2747;
-  background: linear-gradient(135deg, #F7C63C, #F2B705 65%, #DDA600);
+  background: linear-gradient(
+    135deg,
+    #F7C63C,
+    #F2B705 65%,
+    #DDA600
+  );
   border-radius: 16px;
 }
 
@@ -487,7 +460,6 @@
   align-items: center;
   justify-content: space-between;
   gap: 5px;
-
   font-size: 9px;
   font-weight: 800;
 }
@@ -496,7 +468,6 @@
   display: flex;
   align-items: center;
   padding: 0;
-
   color: #0E2747;
   background: transparent;
   border: 0;
@@ -512,7 +483,6 @@
 .phone-balance__amount {
   display: block;
   margin: 5px 0 15px;
-
   font-size: 21px;
   font-weight: 800;
   letter-spacing: -0.8px;
@@ -522,7 +492,6 @@
   display: flex;
   justify-content: space-between;
   padding-top: 8px;
-
   border-top: 1px solid rgba(14, 39, 71, 0.2);
   font-size: 8px;
 }
@@ -543,9 +512,7 @@
   flex-direction: column;
   align-items: center;
   gap: 6px;
-
   padding: 0;
-
   color: var(--app-text);
   background: transparent;
   border: 0;
@@ -555,14 +522,11 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 39px;
   height: 39px;
-
   color: #0E2747;
   background: #F2B705;
   border-radius: 50%;
-
   font-size: 17px;
   font-weight: 800;
 }
@@ -595,9 +559,7 @@
   display: flex;
   align-items: center;
   gap: 7px;
-
   padding: 9px 0;
-
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -605,11 +567,9 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 28px;
   height: 28px;
   flex-shrink: 0;
-
   color: #F2B705;
   background: var(--app-surface);
   border-radius: 50%;
@@ -658,14 +618,11 @@
   right: 0;
   bottom: 0;
   left: 0;
-
   display: flex;
   align-items: center;
   justify-content: space-around;
-
   height: 53px;
   padding: 5px 3px;
-
   background: #102A4C;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
@@ -675,7 +632,6 @@
   flex-direction: column;
   align-items: center;
   gap: 3px;
-
   color: var(--app-muted);
 }
 
@@ -724,7 +680,6 @@
 .phone-chart {
   padding: 14px 10px;
   margin-bottom: 22px;
-
   background: var(--app-surface);
   border-radius: 13px;
 }
@@ -750,7 +705,6 @@
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-
   height: 120px;
   gap: 7px;
 }
@@ -761,7 +715,6 @@
   align-items: center;
   justify-content: flex-end;
   gap: 7px;
-
   height: 100%;
   flex: 1;
 }
@@ -770,7 +723,6 @@
   width: 100%;
   max-width: 17px;
   min-height: 8px;
-
   background: linear-gradient(to top, #DDA600, #F2B705);
   border-radius: 5px 5px 2px 2px;
 }
@@ -790,9 +742,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-
   padding: 12px 0;
-
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -800,10 +750,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 26px;
   height: 26px;
-
   color: #0E2747;
   background: #F2B705;
   border-radius: 50%;
@@ -825,7 +773,8 @@
 ======================================== */
 
 @keyframes phone-float {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0);
   }
 
@@ -844,7 +793,7 @@
   }
 
   .digital-banking__panel {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 45px;
     padding: 50px 40px;
   }
@@ -892,8 +841,9 @@
   }
 
   .digital-banking__phones {
-    min-height: 620px;
+    min-height: 600px;
     justify-content: center;
+    overflow: visible;
   }
 
   .phone--main {
@@ -908,11 +858,48 @@
   .phone-balance__amount {
     font-size: 20px;
   }
+
+  .digital-banking__panel,
+  .digital-banking__content,
+  .digital-banking__intro {
+    min-width: 0;
+  }
 }
 
 /* ========================================
-   REDUCED MOTION
+   SMALL MOBILE
 ======================================== */
+
+@media (max-width: 360px) {
+  .phone--main {
+    width: 250px;
+    height: 540px;
+  }
+
+  .phone-balance__amount {
+    font-size: 18px;
+  }
+
+  .digital-action {
+    gap: 8px;
+    font-size: 9px;
+  }
+
+  .digital-action__icon {
+    width: 33px;
+    height: 33px;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+.digital-banking__link:focus-visible,
+.phone-balance__top button:focus-visible {
+  outline: 2px solid #F2B705;
+  outline-offset: 4px;
+}
 
 @media (prefers-reduced-motion: reduce) {
   .phone--main {

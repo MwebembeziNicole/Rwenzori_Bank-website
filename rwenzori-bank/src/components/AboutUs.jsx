@@ -3,8 +3,11 @@ import './AboutUs.css';
 
 function AboutUs() {
   return (
-    <section className="about-us" id="about">
-
+    <section
+      className="about-us"
+      id="about"
+      aria-labelledby="about-us-heading"
+    >
       <div className="about-us__container">
 
         {/* Left: Bank Story */}
@@ -14,7 +17,7 @@ function AboutUs() {
             OUR STORY
           </p>
 
-          <h2>
+          <h2 id="about-us-heading">
             Rooted in Uganda.
             <br />
             Growing with you.
@@ -34,13 +37,17 @@ function AboutUs() {
             people and businesses that drive Uganda forward.
           </p>
 
-          <Link to="/about" className="about-us__link">
-            Discover Our Story
+          <Link
+            to="/about"
+            className="about-us__link"
+            aria-label="Discover the story of Rwenzori Commercial Bank"
+          >
+            Discover our story
             <span aria-hidden="true">→</span>
           </Link>
 
           <div className="about-us__signature">
-            <span className="about-us__signature-line"></span>
+            <span className="about-us__signature-line" />
             <span>Reach higher. Bank closer.</span>
           </div>
 
@@ -52,6 +59,7 @@ function AboutUs() {
           <img
             src="/images/coffe.jpg"
             alt="A Ugandan farmer standing in a green agricultural field."
+            loading="lazy"
           />
 
           {/* Image Information Panel */}
@@ -67,7 +75,10 @@ function AboutUs() {
               who matter.
             </h3>
 
-            <span className="about-us__panel-arrow">
+            <span
+              className="about-us__panel-arrow"
+              aria-hidden="true"
+            >
               ↗
             </span>
 
@@ -76,7 +87,6 @@ function AboutUs() {
         </div>
 
       </div>
-
     </section>
   );
 }

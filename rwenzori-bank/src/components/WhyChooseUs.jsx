@@ -23,13 +23,19 @@ const benefits = [
 
 function WhyChooseUs() {
   return (
-    <section className="why-us" id="about">
+    <section
+      className="why-us"
+      id="why-us"
+      aria-labelledby="why-us-heading"
+    >
       <div className="why-us__container">
 
+        {/* Image */}
         <div className="why-us__visual">
           <img
             src="/images/coffe.jpg"
-            alt="A woman in a farming community using her mobile phone."
+            alt="A woman from a farming community using her mobile phone."
+            loading="lazy"
           />
 
           <div className="why-us__image-caption">
@@ -37,10 +43,13 @@ function WhyChooseUs() {
           </div>
         </div>
 
+        {/* Content */}
         <div className="why-us__content">
-          <p className="why-us__eyebrow">THE RWENZORI DIFFERENCE</p>
+          <p className="why-us__eyebrow">
+            THE RWENZORI DIFFERENCE
+          </p>
 
-          <h2>
+          <h2 id="why-us-heading">
             Banking that
             <br />
             understands
@@ -54,10 +63,14 @@ function WhyChooseUs() {
             and help people move forward.
           </p>
 
+          {/* Benefits */}
           <div className="why-us__benefits">
             {benefits.map((benefit) => (
-              <article className="why-us__benefit" key={benefit.number}>
-                <span className="why-us__number">
+              <article
+                className="why-us__benefit"
+                key={benefit.number}
+              >
+                <span className="why-us__number" aria-hidden="true">
                   {benefit.number}
                 </span>
 
@@ -69,8 +82,9 @@ function WhyChooseUs() {
             ))}
           </div>
 
-          <a href="#about" className="why-us__link">
-            Discover our story <span aria-hidden="true">→</span>
+          <a href="#about-us" className="why-us__link">
+            Discover our story
+            <span aria-hidden="true">→</span>
           </a>
         </div>
 

@@ -2,8 +2,11 @@ import './Hero.css';
 
 function Hero() {
   return (
-    <section className="hero" aria-labelledby="hero-heading">
-
+    <section
+      id="home"
+      className="hero"
+      aria-labelledby="hero-heading"
+    >
       <div className="hero__content">
 
         {/* Left: Hero Text */}
@@ -28,7 +31,7 @@ function Hero() {
           {/* Call to Action */}
           <div className="hero__actions">
 
-            <a href="#open-account" className="hero__primary-btn">
+            <a href="#contact" className="hero__primary-btn">
               Open an Account
             </a>
 
@@ -66,8 +69,7 @@ function Hero() {
 
           <img
             src="/images/coffe.jpg"
-            alt="A Ugandan farmer wearing a straw hat and yellow shirt,
-            holding a mobile phone and a basket in a green crop field."
+            alt="A Ugandan farmer wearing a straw hat and yellow shirt, holding a mobile phone and a basket in a green crop field."
             className="hero__image"
           />
 

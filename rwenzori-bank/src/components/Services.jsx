@@ -3,12 +3,18 @@ import './Services.css';
 
 function Services() {
   return (
-    <section className="services" id="services">
+    <section
+      className="services"
+      id="services"
+      aria-labelledby="services-heading"
+    >
       <div className="services__container">
 
         {/* Section Header */}
         <div className="services__header">
-          <h2>What can we help you with?</h2>
+          <h2 id="services-heading">
+            What can we help you with?
+          </h2>
 
           <Link to="/services" className="services__all-link">
             See all services <span aria-hidden="true">→</span>
@@ -18,15 +24,17 @@ function Services() {
         {/* Services Grid */}
         <div className="services__grid">
 
-          {/* 1. Personal Banking */}
+          {/* Personal Banking */}
           <Link
             to="/personal-banking"
             className="service-card service-card--personal"
+            aria-label="Explore Personal Banking"
           >
             <div className="service-card__image personal__image">
               <img
                 src="/images/credit.jpg"
                 alt="Customer using banking services to manage personal finances."
+                loading="lazy"
               />
             </div>
 
@@ -48,10 +56,11 @@ function Services() {
             </div>
           </Link>
 
-          {/* 2. Loans */}
+          {/* Loans */}
           <Link
             to="/loans"
             className="service-card service-card--loans"
+            aria-label="Explore our loan options"
           >
             <span className="service-card__arrow" aria-hidden="true">
               →
@@ -61,7 +70,7 @@ function Services() {
               <span className="loans__highlight">48 hrs</span>
 
               <span className="loans__label">
-                from application to loan decision
+                From application to loan decision
               </span>
 
               <h3>Loans</h3>
@@ -73,21 +82,19 @@ function Services() {
             </div>
 
             <div className="loans__image">
-                <img
-                    src="/images/loans.jpg"
-                    alt="Customer accessing financial support through banking services."
-                />
+              <img
+                src="/images/loans.jpg"
+                alt="Customer accessing financial support through banking services."
+                loading="lazy"
+              />
             </div>
-
-            <span className="service-card__arrow" aria-hidden="true">
-              →
-            </span>
           </Link>
 
-          {/* 3. Business Banking */}
+          {/* Business Banking */}
           <Link
             to="/business-banking"
             className="service-card service-card--business"
+            aria-label="Explore Business Banking"
           >
             <span className="service-card__arrow" aria-hidden="true">
               →
@@ -104,16 +111,18 @@ function Services() {
 
             <div className="business__image">
               <img
-                src="/images/credit card.jpg"
+                src="/images/credit-card.jpg"
                 alt="Bank card representing convenient business payment services."
+                loading="lazy"
               />
             </div>
           </Link>
 
-          {/* 4. Digital Banking */}
+          {/* Digital Banking */}
           <Link
             to="/digital-banking"
             className="service-card service-card--digital"
+            aria-label="Explore Digital Banking"
           >
             <div className="digital__content">
               <span className="digital__highlight">*270#</span>
@@ -134,6 +143,7 @@ function Services() {
               <img
                 src="/images/manphone.jpg"
                 alt="Customer using a mobile phone to access digital banking."
+                loading="lazy"
               />
             </div>
 

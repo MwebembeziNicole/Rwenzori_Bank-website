@@ -5,41 +5,45 @@ const goals = [
   {
     id: 1,
     title: 'Save for tomorrow',
-    description: 'Build your savings and prepare for the things that matter most.',
+    description:
+      'Build your savings and prepare for the things that matter most.',
     linkText: 'Learn more about savings',
     link: '/personal-banking',
     image: '/images/goal-save.jpg',
-    alt: 'Person putting money aside for future savings.',
+    imageAlt: 'Person putting money aside for future savings.',
     color: 'gold',
   },
   {
     id: 2,
     title: 'Pay school fees',
-    description: 'Plan ahead for school fees and keep your children’s education on track.',
+    description:
+      'Plan ahead for school fees and keep your children’s education on track.',
     linkText: 'Learn more about school fees',
     link: '/personal-banking',
     image: '/images/goal-fees.jpg',
-    alt: 'Parent preparing to pay school fees.',
+    imageAlt: 'Parent preparing to pay school fees.',
     color: 'green',
   },
   {
     id: 3,
     title: 'Grow my business',
-    description: 'Get the financial support you need to manage stock and grow your business.',
+    description:
+      'Get the financial support you need to manage stock and grow your business.',
     linkText: 'Learn more about business loans',
     link: '/loans',
     image: '/images/goal-business.jpg',
-    alt: 'Small business owner serving a customer.',
+    imageAlt: 'Small business owner serving a customer.',
     color: 'navy',
   },
   {
     id: 4,
     title: 'Farm through every season',
-    description: 'Get support for farm inputs, workers and the next planting season.',
+    description:
+      'Get support for farm inputs, workers and the next planting season.',
     linkText: 'Learn more about Mavuno Agri Loan',
     link: '/loans',
     image: '/images/goal-farm.jpg',
-    alt: 'Ugandan farmer working in a green agricultural field.',
+    imageAlt: 'Ugandan farmer working in a green agricultural field.',
     color: 'gold',
   },
 ];
@@ -47,14 +51,12 @@ const goals = [
 function GoalCard({ goal }) {
   return (
     <article className={`goal-card goal-card--${goal.color}`}>
-      <div className="goal-card__image">
+      <div className="goal-card__image-wrapper">
         <img
+          className="goal-card__image"
           src={goal.image}
-          alt={goal.alt}
+          alt={goal.imageAlt}
           loading="lazy"
-          onError={(event) => {
-            event.currentTarget.style.display = 'none';
-          }}
         />
       </div>
 
@@ -74,15 +76,20 @@ function GoalCard({ goal }) {
 
 function Goals() {
   return (
-    <section className="goals" id="goals">
+    <section
+      className="goals"
+      id="goals"
+      aria-labelledby="goals-heading"
+    >
       <div className="goals__container">
-
         <div className="goals__header">
-          <span className="goals__eyebrow">BANKING AROUND YOUR NEEDS</span>
+          <span className="goals__eyebrow">
+            BANKING AROUND YOUR NEEDS
+          </span>
 
-          <h2>Your goals, our priority</h2>
+          <h2 id="goals-heading">Your goals, our priority</h2>
 
-          <span className="goals__underline"></span>
+          <div className="goals__underline"></div>
         </div>
 
         <div className="goals__grid">
@@ -90,7 +97,6 @@ function Goals() {
             <GoalCard key={goal.id} goal={goal} />
           ))}
         </div>
-
       </div>
     </section>
   );

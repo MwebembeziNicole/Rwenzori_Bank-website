@@ -6,7 +6,6 @@ import WhyChooseUs from './components/WhyChooseUs';
 import DigitalBanking from './components/DigitalBanking';
 import AboutUs from './components/AboutUs';
 import Testimonials from './components/Testimonials';
-import News from './components/News';
 import Footer from './components/Footer';
 
 function App() {
@@ -22,7 +21,6 @@ function App() {
         <DigitalBanking />
         <AboutUs />
         <Testimonials />
-        <News />
       </main>
 
       <Footer />

@@ -1,17 +1,19 @@
-import { testimonials } from '../data/Testimonials';
+import { testimonials } from '../data/testimonials';
 import './Testimonials.css';
 
 function TestimonialCard({ testimonial }) {
   return (
     <article className="testimonial-card">
       <div className="testimonial-card__header">
-        <div className="testimonial-card__avatar">
+        <div className="testimonial-card__avatar" aria-hidden="true">
           {testimonial.initials}
         </div>
 
         <div className="testimonial-card__identity">
           <h3>{testimonial.name}</h3>
-          <p>{testimonial.role} · {testimonial.town}</p>
+          <p>
+            {testimonial.role} · {testimonial.town}
+          </p>
         </div>
       </div>
 
@@ -22,12 +24,17 @@ function TestimonialCard({ testimonial }) {
       <div className="testimonial-card__footer">
         <div
           className="testimonial-card__rating"
+          role="img"
           aria-label={`${testimonial.rating} out of 5 stars`}
         >
           {Array.from({ length: 5 }, (_, index) => (
             <span
               key={index}
-              className={index < testimonial.rating ? 'star star--filled' : 'star star--empty'}
+              className={
+                index < testimonial.rating
+                  ? 'star star--filled'
+                  : 'star star--empty'
+              }
               aria-hidden="true"
             >
               ★
@@ -45,16 +52,21 @@ function TestimonialCard({ testimonial }) {
 
 function Testimonials() {
   return (
-    <section className="testimonials" id="testimonials">
+    <section
+      className="testimonials"
+      id="testimonials"
+      aria-labelledby="testimonials-heading"
+    >
       <div className="testimonials__container">
 
+        {/* Section Header */}
         <div className="testimonials__header">
           <div>
             <span className="testimonials__eyebrow">
               COMMUNITY VOICES
             </span>
 
-            <h2>
+            <h2 id="testimonials-heading">
               Banking that makes
               <br />
               a difference.
@@ -67,6 +79,7 @@ function Testimonials() {
           </p>
         </div>
 
+        {/* Three Testimonials */}
         <div className="testimonials__grid">
           {testimonials.map((testimonial) => (
             <TestimonialCard
@@ -76,7 +89,11 @@ function Testimonials() {
           ))}
         </div>
 
-       
+        {/* Portfolio Disclaimer */}
+        <p className="testimonials__disclaimer">
+          Testimonials are illustrative content created for this
+          portfolio project.
+        </p>
 
       </div>
     </section>
