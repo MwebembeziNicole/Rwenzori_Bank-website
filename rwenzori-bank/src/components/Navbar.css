@@ -1,264 +1,143 @@
-/* ========================================
-   RWENZORI COMMERCIAL BANK
-   NAVIGATION BAR
-======================================== */
-
 .navbar {
   position: sticky;
   top: 0;
   z-index: 1000;
-  width: 100%;
-  height: 76px;
-  background: var(--cream);
-  border-bottom: 1px solid rgba(14, 39, 71, 0.08);
+  background: #ffffff;
+  border-bottom: 1px solid #e3e6ea;
+  font-family: 'Manrope', sans-serif;
 }
 
 .navbar__container {
-  width: 100%;
-  max-width: 1600px;
-  height: 100%;
+  max-width: 1200px;
+  height: 76px;
   margin: 0 auto;
-  padding: 0 6% ;
-
+  padding: 0 24px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 30px;
+  gap: 24px;
 }
 
-/* LOGO */
-
 .navbar__logo {
-  display: flex;
-  align-items: center;
   flex-shrink: 0;
 }
 
 .navbar__logo img {
   display: block;
   width: auto;
-  height: 48px;
-  object-fit: contain;
-  mix-blend-mode: multiply;
+  height: 52px;
 }
 
-/* DESKTOP LINKS */
-
-.navbar__links {
+.navbar__menu {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 27px;
-  flex: 1;
+  gap: 24px;
 }
 
 .navbar__link {
-  position: relative;
-  color: var(--navy);
-  font-size: 13px;
-  font-weight: 700;
+  color: #0e2747;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
   white-space: nowrap;
-  transition: color 0.2s ease;
-}
-
-.navbar__link::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  bottom: -7px;
-  width: 0;
-  height: 2px;
-  background: var(--gold);
-  transition: width 0.25s ease;
 }
 
 .navbar__link:hover {
-  color: var(--forest-green);
+  text-decoration: underline;
+  text-underline-offset: 6px;
 }
-
-.navbar__link:hover::after {
-  width: 100%;
-}
-
-/* INTERNET BANKING BUTTON */
 
 .navbar__internet-banking {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-
-  padding: 13px 18px;
-  background: var(--navy);
-  color: var(--white);
-
-  border: 1px solid var(--navy);
+  padding: 12px 18px;
   border-radius: 4px;
-
-  font-size: 12px;
-  font-weight: 800;
+  background: #0e2747;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
   white-space: nowrap;
-
-  transition:
-    background 0.25s ease,
-    color 0.25s ease;
 }
 
 .navbar__internet-banking:hover {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--navy);
+  background: #1a3a63;
 }
-
-/* MOBILE MENU BUTTON */
 
 .navbar__menu-button {
   display: none;
-  align-items: center;
-  justify-content: center;
-
-  width: 44px;
-  height: 44px;
-
-  background: transparent;
-  border: 1px solid rgba(14, 39, 71, 0.15);
-  border-radius: 5px;
-
-  color: var(--navy);
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid #0e2747;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #0e2747;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
 }
-
-/* MOBILE DROPDOWN */
-
-.navbar__mobile-menu {
-  display: none;
-}
-
-/* FOCUS ACCESSIBILITY */
 
 .navbar a:focus-visible,
 .navbar button:focus-visible {
-  outline: 2px solid var(--gold);
-  outline-offset: 4px;
+  outline: 2px solid #f2b705;
+  outline-offset: 3px;
 }
 
-/* ========================================
-   TABLET AND MOBILE
-======================================== */
+/* TABLET AND PHONE */
 
-@media (max-width: 1100px) {
+@media (max-width: 1080px) {
   .navbar__container {
-    padding: 0 5%;
-  }
-
-  .navbar__links {
-    gap: 16px;
-  }
-
-  .navbar__link {
-    font-size: 12px;
-  }
-}
-
-@media (max-width: 900px) {
-  .navbar {
-    height: 70px;
-  }
-
-  .navbar__links,
-  .navbar__internet-banking {
-    display: none;
-  }
-
-  .navbar__menu-button {
-    display: inline-flex;
-  }
-
-  .navbar__logo img {
-    height: 42px;
-  }
-
-  .navbar__mobile-menu {
-    position: absolute;
-    top: 100%;
-    left: 0;
-
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-
-    width: 100%;
-    padding: 0 5%;
-
-    background: var(--cream);
-    border-bottom: 1px solid rgba(14, 39, 71, 0.1);
-
-    max-height: 0;
-    overflow: hidden;
-    visibility: hidden;
-
-    transition:
-      max-height 0.3s ease,
-      padding 0.3s ease,
-      visibility 0.3s ease;
-  }
-
-  .navbar__mobile-menu--open {
-    max-height: 500px;
-    padding-top: 15px;
-    padding-bottom: 20px;
-    visibility: visible;
-  }
-
-  .navbar__mobile-menu > a {
-    display: block;
-    padding: 13px 0;
-
-    color: var(--navy);
-    font-size: 14px;
-    font-weight: 700;
-
-    border-bottom: 1px solid rgba(14, 39, 71, 0.08);
-  }
-
-  .navbar__mobile-menu > a:hover {
-    color: var(--forest-green);
-  }
-
-  .navbar__mobile-menu .navbar__mobile-banking {
-    margin-top: 12px;
-    padding: 14px 18px;
-
-    background: var(--navy);
-    color: var(--white);
-    text-align: center;
-
-    border: none;
-    border-radius: 4px;
-  }
-}
-
-/* SMALL MOBILE */
-
-@media (max-width: 600px) {
-  .navbar {
     height: 68px;
   }
 
-  .navbar__container {
-    padding: 0 22px;
+  .navbar__logo img {
+    height: 44px;
   }
 
-  .navbar__logo img {
-    height: 38px;
+  .navbar__menu-button {
+    display: block;
+  }
+
+  .navbar__menu {
+    display: none;
+  }
+
+  .navbar__menu--open {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    max-height: calc(100vh - 68px);
+    overflow-y: auto;
+    padding: 8px 24px 24px;
+    background: #ffffff;
+    border-bottom: 1px solid #e3e6ea;
+    box-shadow: 0 12px 20px rgba(14, 39, 71, 0.1);
+  }
+
+  .navbar__link {
+    padding: 15px 0;
+    border-bottom: 1px solid #e3e6ea;
+    font-size: 16px;
+  }
+
+  .navbar__internet-banking {
+    margin-top: 20px;
+    padding: 15px;
+    font-size: 16px;
+    text-align: center;
   }
 }
 
-/* REDUCED MOTION */
+@media (max-width: 600px) {
+  .navbar__container {
+    padding: 0 20px;
+  }
 
-@media (prefers-reduced-motion: reduce) {
-  .navbar *,
-  .navbar *::before,
-  .navbar *::after {
-    transition: none !important;
+  .navbar__menu--open {
+    padding: 8px 20px 20px;
   }
 }

@@ -63,7 +63,7 @@ function Footer() {
 
         <div className="footer__bottom">
           <p>© 2026 Rwenzori Commercial Bank</p>
-          <p>A fictional bank created for a portfolio project.</p>
+          
         </div>
       </div>
     </footer>

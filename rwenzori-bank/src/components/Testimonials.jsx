@@ -20,9 +20,7 @@ function Testimonials() {
           ))}
         </div>
 
-        <p className="testimonials__note">
-          Testimonials are illustrative content created for this portfolio project.
-        </p>
+        
       </div>
     </section>
   );

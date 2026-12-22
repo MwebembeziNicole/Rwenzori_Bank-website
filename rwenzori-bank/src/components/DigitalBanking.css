@@ -3,10 +3,16 @@
 ======================================== */
 
 .digital-banking {
+  --app-bg: #0E2747;
+  --app-surface: #16325A;
+  --app-text: #FFFFFF;
+  --app-muted: #A9B4C4;
+
   width: 100%;
-  padding: 100px 6%;
-  background: #F7F3EC;
-  box-sizing: border-box;
+  padding: 0 0 72px;
+  background: #FFFFFF;
+  font-family: 'Manrope', sans-serif;
+  scroll-margin-top: 90px;
 }
 
 .digital-banking *,
@@ -16,20 +22,16 @@
 }
 
 .digital-banking__container {
-  width: 100%;
-  max-width: 1440px;
+  max-width: 1200px;
   margin: 0 auto;
+  padding: 0 24px;
 }
 
 .digital-banking__panel {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
-  gap: 50px;
-  padding: 65px 55px;
-  overflow: hidden;
-  background: #FFFFFF;
-  border-radius: 28px;
+  gap: 56px;
 }
 
 /* ========================================
@@ -38,74 +40,59 @@
 
 .digital-banking__content {
   min-width: 0;
-  max-width: 560px;
 }
 
 .digital-banking__eyebrow {
-  display: inline-block;
-  margin-bottom: 15px;
-  color: #B88A00;
-  font-family: 'Manrope', sans-serif;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1.8px;
+  display: block;
+  margin-bottom: 8px;
+  color: #3F5B3A;
+  font-size: 14px;
+  font-weight: 700;
 }
 
 .digital-banking__content h2 {
-  margin: 0 0 18px;
+  margin: 0 0 16px;
   color: #0E2747;
-  font-family: 'Fraunces', serif;
-  font-size: clamp(38px, 4vw, 54px);
-  font-weight: 500;
-  line-height: 1.1;
+  font-family: inherit;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
 }
 
 .digital-banking__intro {
-  max-width: 490px;
-  margin: 0 0 30px;
-  color: #3A3A3A;
-  font-family: 'Manrope', sans-serif;
-  font-size: 13px;
-  line-height: 1.9;
+  max-width: 480px;
+  margin: 0 0 28px;
+  color: #444444;
+  font-size: 16px;
+  line-height: 1.65;
 }
 
 /* ========================================
-   QUICK ACTION TILES
+   QUICK ACTIONS
 ======================================== */
 
 .digital-banking__actions {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 13px;
-  margin-bottom: 27px;
+  gap: 12px;
+  margin-bottom: 28px;
 }
 
 .digital-action {
   display: flex;
   align-items: center;
-  gap: 13px;
-  min-height: 65px;
-  padding: 12px 15px;
-  background: #FFFFFF;
-  border: 1px solid rgba(14, 39, 71, 0.07);
-  border-radius: 13px;
-  box-shadow: 0 4px 13px rgba(14, 39, 71, 0.06);
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #DDE1E6;
+  border-radius: 4px;
   color: #0E2747;
-  font-family: 'Manrope', sans-serif;
-  font-size: 11px;
-  font-weight: 700;
+  font-size: 15px;
+  font-weight: 600;
 }
 
 .digital-action__icon {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 38px;
-  height: 38px;
   flex-shrink: 0;
-  color: #0E2747;
-  background: #F2B705;
-  border-radius: 50%;
 }
 
 /* ========================================
@@ -113,100 +100,25 @@
 ======================================== */
 
 .digital-banking__features {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 13px 18px;
-  margin: 0 0 28px;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .digital-banking__features li {
   display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  color: #3A3A3A;
-  font-family: 'Manrope', sans-serif;
-  font-size: 10px;
-  line-height: 1.6;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  color: #333333;
+  font-size: 15px;
+  line-height: 1.5;
 }
 
 .digital-banking__check {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 18px;
-  height: 18px;
   flex-shrink: 0;
-  color: #FFFFFF;
-  background: #3F5B3A;
-  border-radius: 50%;
-}
-
-/* ========================================
-   STORE PILLS
-======================================== */
-
-.digital-banking__stores {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-bottom: 20px;
-}
-
-.store-pill {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-width: 145px;
-  padding: 10px 14px;
-  color: #FFFFFF;
-  background: #0E2747;
-  border-radius: 9px;
-}
-
-.store-pill span {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.store-pill small {
-  font-family: 'Manrope', sans-serif;
-  font-size: 8px;
-  letter-spacing: 1px;
-}
-
-.store-pill strong {
-  font-family: 'Manrope', sans-serif;
-  font-size: 11px;
-}
-
-.digital-banking__security {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin-bottom: 18px;
   color: #3F5B3A;
-  font-family: 'Manrope', sans-serif;
-  font-size: 11px;
-  font-weight: 800;
-}
-
-.digital-banking__link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: #3F5B3A;
-  font-family: 'Manrope', sans-serif;
-  font-size: 12px;
-  font-weight: 800;
-  text-decoration: none;
-  transition: gap 250ms ease;
-}
-
-.digital-banking__link:hover {
-  gap: 15px;
 }
 
 /* ========================================
@@ -322,7 +234,7 @@
   justify-content: space-between;
   height: 42px;
   padding: 8px 17px 0;
-  color: var(--app-text, #F7F3EC);
+  color: var(--app-text, #FFFFFF);
   font-family: 'Manrope', sans-serif;
   font-size: 10px;
   font-weight: 800;
@@ -369,7 +281,7 @@
   position: relative;
   height: calc(100% - 42px);
   padding: 8px 13px 0;
-  color: var(--app-text, #F7F3EC);
+  color: var(--app-text, #FFFFFF);
   font-family: 'Manrope', sans-serif;
 }
 
@@ -395,7 +307,7 @@
   color: #0E2747;
   background: #F2B705;
   border-radius: 50%;
-  font-family: 'Fraunces', serif;
+  font-family: 'Manrope', sans-serif;
   font-size: 19px;
   font-weight: 700;
 }
@@ -606,7 +518,7 @@
 }
 
 .phone-transaction__amount--expense {
-  color: #F7F3EC;
+  color: #FFFFFF;
 }
 
 /* ========================================
@@ -788,22 +700,13 @@
 ======================================== */
 
 @media (max-width: 1024px) {
-  .digital-banking {
-    padding: 80px 5%;
-  }
-
   .digital-banking__panel {
     grid-template-columns: minmax(0, 1fr);
-    gap: 45px;
-    padding: 50px 40px;
-  }
-
-  .digital-banking__content {
-    max-width: 700px;
+    gap: 40px;
   }
 
   .digital-banking__phones {
-    min-height: 650px;
+    min-height: 640px;
   }
 }
 
@@ -813,37 +716,20 @@
 
 @media (max-width: 600px) {
   .digital-banking {
-    padding: 60px 5%;
+    padding: 0 0 48px;
   }
 
-  .digital-banking__panel {
-    padding: 35px 20px;
-    gap: 35px;
-    border-radius: 20px;
-  }
-
-  .digital-banking__content h2 {
-    font-size: 38px;
-  }
-
-  .digital-banking__actions {
-    gap: 10px;
+  .digital-banking__container {
+    padding: 0 20px;
   }
 
   .digital-action {
-    padding: 10px;
-    font-size: 10px;
-  }
-
-  .digital-banking__features {
-    grid-template-columns: 1fr;
-    gap: 12px;
+    padding: 12px;
+    font-size: 14px;
   }
 
   .digital-banking__phones {
     min-height: 600px;
-    justify-content: center;
-    overflow: visible;
   }
 
   .phone--main {
@@ -854,59 +740,19 @@
   .phone--back {
     display: none;
   }
-
-  .phone-balance__amount {
-    font-size: 20px;
-  }
-
-  .digital-banking__panel,
-  .digital-banking__content,
-  .digital-banking__intro {
-    min-width: 0;
-  }
-}
-
-/* ========================================
-   SMALL MOBILE
-======================================== */
-
-@media (max-width: 360px) {
-  .phone--main {
-    width: 250px;
-    height: 540px;
-  }
-
-  .phone-balance__amount {
-    font-size: 18px;
-  }
-
-  .digital-action {
-    gap: 8px;
-    font-size: 9px;
-  }
-
-  .digital-action__icon {
-    width: 33px;
-    height: 33px;
-  }
 }
 
 /* ========================================
    ACCESSIBILITY
 ======================================== */
 
-.digital-banking__link:focus-visible,
 .phone-balance__top button:focus-visible {
-  outline: 2px solid #F2B705;
+  outline: 2px solid #0E2747;
   outline-offset: 4px;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .phone--main {
     animation: none;
-  }
-
-  .digital-banking__link {
-    transition: none;
   }
 }

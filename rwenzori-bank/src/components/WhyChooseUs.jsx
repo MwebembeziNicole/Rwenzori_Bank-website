@@ -35,10 +35,7 @@ function WhyChooseUs() {
               ))}
             </tbody>
           </table>
-          <p className="open-account__note">
-            Rwenzori Commercial Bank is a fictional bank created for a
-            portfolio project. No real accounts are offered.
-          </p>
+          
         </div>
       </div>
     </section>

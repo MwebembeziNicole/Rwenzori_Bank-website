@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
 import './DigitalBanking.css';
 
 function Icon({ name, size = 20 }) {
@@ -33,12 +32,6 @@ function Icon({ name, size = 20 }) {
       <>
         <rect x="2" y="4" width="20" height="16" rx="3" />
         <path d="M2 9h20M6 15h4" />
-      </>
-    ),
-    shield: (
-      <>
-        <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" />
-        <path d="m9 12 2 2 4-4" />
       </>
     ),
     wifi: (
@@ -371,39 +364,6 @@ function DigitalBanking() {
                 </li>
               ))}
             </ul>
-
-            <div className="digital-banking__stores">
-              <div className="store-pill">
-                <Icon name="phone" size={20} />
-
-                <span>
-                  <small>ANDROID</small>
-                  <strong>Coming soon</strong>
-                </span>
-              </div>
-
-              <div className="store-pill">
-                <Icon name="phone" size={20} />
-
-                <span>
-                  <small>iOS</small>
-                  <strong>Coming soon</strong>
-                </span>
-              </div>
-            </div>
-
-            <div className="digital-banking__security">
-              <Icon name="shield" size={19} />
-              <span>Secure. Simple. Yours.</span>
-            </div>
-
-            <Link
-              to="/digital-banking"
-              className="digital-banking__link"
-              aria-label="Explore RCB digital banking"
-            >
-              Explore digital banking <span>→</span>
-            </Link>
           </div>
 
           <div className="digital-banking__phones">
