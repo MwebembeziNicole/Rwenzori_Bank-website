@@ -1,0 +1,291 @@
+/* ========================================
+   GOALS SECTION
+======================================== */
+
+.goals {
+  width: 100%;
+  padding: 100px 6%;
+  background-color: #F7F3EC;
+  box-sizing: border-box;
+}
+
+.goals *,
+.goals *::before,
+.goals *::after {
+  box-sizing: border-box;
+}
+
+.goals__container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* ========================================
+   SECTION HEADER
+======================================== */
+
+.goals__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.goals__eyebrow {
+  margin-bottom: 14px;
+  color: #3F5B3A;
+  font-family: 'Manrope', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.goals__header h2 {
+  margin: 0;
+  color: #0E2747;
+  font-family: 'Fraunces', serif;
+  font-size: clamp(38px, 4vw, 54px);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.goals__underline {
+  display: block;
+  width: 60px;
+  height: 5px;
+  margin-top: 22px;
+  background-color: #F2B705;
+  border-radius: 10px;
+}
+
+/* ========================================
+   GOALS GRID
+======================================== */
+
+.goals__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+/* ========================================
+   GOAL CARD
+======================================== */
+
+.goal-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+
+  background-color: #FFFFFF;
+  border-radius: 18px;
+
+  border-bottom: 5px solid #F2B705;
+
+  box-shadow: 0 5px 18px rgba(14, 39, 71, 0.06);
+
+  transition:
+    transform 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.goal-card--gold {
+  border-bottom-color: #F2B705;
+}
+
+.goal-card--green {
+  border-bottom-color: #3F5B3A;
+}
+
+.goal-card--navy {
+  border-bottom-color: #0E2747;
+}
+
+.goal-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(14, 39, 71, 0.14);
+}
+
+/* ========================================
+   CARD IMAGE
+======================================== */
+
+.goal-card__image {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  flex-shrink: 0;
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #0E2747,
+    #3F5B3A
+  );
+}
+
+.goal-card__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 500ms ease;
+}
+
+.goal-card:hover .goal-card__image img {
+  transform: scale(1.05);
+}
+
+/* ========================================
+   CARD CONTENT
+======================================== */
+
+.goal-card__content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  padding: 25px 22px 28px;
+}
+
+.goal-card__content h3 {
+  margin: 0 0 12px;
+
+  color: #0E2747;
+  font-family: 'Fraunces', serif;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.goal-card__content p {
+  margin: 0 0 25px;
+
+  color: #3A3A3A;
+  font-family: 'Manrope', sans-serif;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* ========================================
+   CARD LINK
+======================================== */
+
+.goal-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  width: fit-content;
+  margin-top: auto;
+
+  color: #3F5B3A;
+  font-family: 'Manrope', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition: gap 250ms ease;
+}
+
+.goal-card__link span {
+  font-size: 17px;
+  line-height: 1;
+}
+
+.goal-card__link:hover {
+  gap: 13px;
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1024px) {
+  .goals {
+    padding: 85px 5%;
+  }
+
+  .goals__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .goal-card__image {
+    height: 260px;
+  }
+
+  .goal-card__content {
+    padding: 24px;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+  .goals {
+    padding: 70px 6%;
+  }
+
+  .goals__header {
+    margin-bottom: 35px;
+  }
+
+  .goals__header h2 {
+    font-size: 38px;
+  }
+
+  .goals__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .goal-card__image {
+    height: 240px;
+  }
+
+  .goal-card__content {
+    padding: 23px;
+  }
+
+  .goal-card__content h3 {
+    font-size: 24px;
+  }
+
+  .goal-card__content p {
+    font-size: 13px;
+  }
+
+  .goal-card__link {
+    font-size: 12px;
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .goal-card,
+  .goal-card__image img,
+  .goal-card__link {
+    transition: none;
+  }
+
+  .goal-card:hover {
+    transform: none;
+  }
+
+  .goal-card:hover .goal-card__image img {
+    transform: none;
+  }
+}

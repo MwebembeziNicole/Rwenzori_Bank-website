@@ -1,6 +1,6 @@
 export const testimonials = [
   {
-    name: 'Sarah N.',
+    name: 'Sarah Nabatanzi.',
     initials: 'SN',
     role: 'Coffee farmer',
     town: 'Kasese',
@@ -10,7 +10,7 @@ export const testimonials = [
       'I got the Mavuno Agri Loan before the coffee planting season. I was able to buy fertilizer and pay workers without selling my coffee early.',
   },
   {
-    name: 'James K.',
+    name: 'Pouch Obot.',
     initials: 'JK',
     role: 'Guesthouse owner',
     town: 'Fort Portal',
@@ -20,7 +20,7 @@ export const testimonials = [
       'I used to travel into town to deposit money and pay suppliers. Now I manage payments from my guesthouse and spend more time attending to guests.',
   },
   {
-    name: 'Grace A.',
+    name: 'Grace Arinaitwe',
     initials: 'GA',
     role: 'Teacher',
     town: 'Kampala',
