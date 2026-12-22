@@ -6,21 +6,28 @@
 .app {
   width: 100%;
   min-height: 100vh;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
-/* Prevent horizontal overflow */
+/* Root container */
 #root {
   width: 100%;
   min-height: 100vh;
 }
 
-/* Consistent section behavior */
+/* Main content */
 main {
   width: 100%;
 }
 
-/* Smooth anchor navigation */
+/* Section anchor positioning */
 section[id] {
   scroll-margin-top: 80px;
+}
+
+/* Mobile anchor positioning */
+@media (max-width: 600px) {
+  section[id] {
+    scroll-margin-top: 70px;
+  }
 }

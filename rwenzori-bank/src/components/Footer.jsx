@@ -4,13 +4,16 @@ import './Footer.css';
 
 function Footer() {
   const [email, setEmail] = useState('');
+  const [message, setMessage] = useState('');
 
   const handleSubscribe = (event) => {
     event.preventDefault();
 
     if (!email.trim()) return;
 
-    alert('Thank you for subscribing! This is a portfolio demonstration.');
+    setMessage(
+      'Thank you for subscribing! This is a portfolio demonstration.'
+    );
 
     setEmail('');
   };
@@ -41,7 +44,6 @@ function Footer() {
         ['Who we are', '/about'],
         ['Leadership', '/about'],
         ['Careers', '/careers'],
-        ['News', '/news'],
         ['Branch locator', '/branches'],
       ],
     },
@@ -96,7 +98,7 @@ function Footer() {
             <h3>Stay connected.</h3>
 
             <p>
-              Get the latest news, banking updates and community stories
+              Get the latest banking updates and community stories
               from Rwenzori Commercial Bank.
             </p>
 
@@ -113,7 +115,10 @@ function Footer() {
                 type="email"
                 placeholder="Enter your email address"
                 value={email}
-                onChange={(event) => setEmail(event.target.value)}
+                onChange={(event) => {
+                  setEmail(event.target.value);
+                  setMessage('');
+                }}
                 required
               />
 
@@ -121,6 +126,12 @@ function Footer() {
                 Subscribe
               </button>
             </form>
+
+            {message && (
+              <p className="footer-success-message" role="status">
+                {message}
+              </p>
+            )}
 
             <span className="footer-newsletter-note">
               This subscription form is a demonstration.
@@ -161,7 +172,7 @@ function Footer() {
 
         </div>
 
-        {/* Contact strip */}
+        {/* Contact information */}
         <div className="footer-contact-strip">
 
           <div className="footer-contact-item">
@@ -200,22 +211,54 @@ function Footer() {
             <Link to="/cookies">Cookie Policy</Link>
           </div>
 
+          {/* Social media */}
           <div className="footer-socials" aria-label="Social media">
-            <a href="https://facebook.com" aria-label="Facebook">
+
+            <a
+              href="https://facebook.com"
+              aria-label="Facebook"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               f
             </a>
-            <a href="https://x.com" aria-label="X">
+
+            <a
+              href="https://x.com"
+              aria-label="X"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               𝕏
             </a>
-            <a href="https://instagram.com" aria-label="Instagram">
+
+            <a
+              href="https://instagram.com"
+              aria-label="Instagram"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               ◎
             </a>
-            <a href="https://linkedin.com" aria-label="LinkedIn">
+
+            <a
+              href="https://linkedin.com"
+              aria-label="LinkedIn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               in
             </a>
-            <a href="https://whatsapp.com" aria-label="WhatsApp">
+
+            <a
+              href="https://whatsapp.com"
+              aria-label="WhatsApp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               ☎
             </a>
+
           </div>
 
         </div>

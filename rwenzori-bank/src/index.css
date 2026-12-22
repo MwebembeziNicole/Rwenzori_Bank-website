@@ -3,7 +3,7 @@
    RWENZORI COMMERCIAL BANK
 ======================================== */
 
-/* Design system variables */
+/* DESIGN SYSTEM */
 :root {
   --navy: #0E2747;
   --cream: #F7F3EC;
@@ -15,9 +15,12 @@
 
   --font-heading: 'Fraunces', serif;
   --font-body: 'Manrope', sans-serif;
+
+  --content-width: 1400px;
+  --section-padding: 100px 6%;
 }
 
-/* Reset */
+/* RESET */
 *,
 *::before,
 *::after {
@@ -27,6 +30,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -36,6 +40,7 @@ body {
   background: var(--cream);
   color: var(--body-text);
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 #root {
@@ -43,14 +48,20 @@ body {
   min-height: 100vh;
 }
 
+/* TYPOGRAPHY */
 h1,
 h2,
 h3,
 h4,
 h5,
 h6 {
+  margin-top: 0;
   font-family: var(--font-heading);
   color: var(--navy);
+}
+
+p {
+  line-height: 1.7;
 }
 
 a {
@@ -63,7 +74,7 @@ button,
 input,
 textarea,
 select {
-  font-family: inherit;
+  font-family: var(--font-body);
 }
 
 button {
@@ -75,12 +86,25 @@ img {
   max-width: 100%;
 }
 
+/* ACCESSIBILITY */
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
 ::selection {
   color: var(--navy);
   background: var(--gold);
 }
 
-/* Accessibility */
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  html {
+    scroll-padding-top: 70px;
+  }
+}
+
+/* REDUCED MOTION */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

@@ -1,629 +1,84 @@
-/* ========================================
-   SERVICES SECTION
-======================================== */
-
 .services {
-  width: 100%;
-  padding: 100px 6% 110px;
-  background-color: #F7F3EC;
+  background: #ffffff;
+  padding: 72px 0;
+  font-family: 'Manrope', sans-serif;
 }
 
 .services__container {
-  width: 100%;
-  max-width: 1440px;
+  max-width: 1200px;
   margin: 0 auto;
+  padding: 0 24px;
 }
 
-/* ========================================
-   SECTION HEADER
-======================================== */
-
-.services__header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 25px;
-  margin-bottom: 35px;
-}
-
-.services__header h2 {
-  margin: 0;
-  color: #0E2747;
-  font-family: 'Fraunces', serif;
-  font-size: clamp(36px, 4vw, 52px);
-  font-weight: 600;
-  line-height: 1.1;
-  letter-spacing: -1.5px;
-}
-
-.services__all-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  color: #3F5B3A;
-  font-family: 'Manrope', sans-serif;
-  font-size: 14px;
+.services h2 {
+  margin: 0 0 32px;
+  font-family: inherit;
+  font-size: 30px;
   font-weight: 700;
-  text-decoration: none;
-  white-space: nowrap;
+  color: #0e2747;
 }
-
-.services__all-link span {
-  transition: transform 300ms ease;
-}
-
-.services__all-link:hover span {
-  transform: translateX(5px);
-}
-
-/* ========================================
-   SERVICES GRID
-======================================== */
 
 .services__grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-template-rows: repeat(2, 300px);
-  gap: 20px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
 }
 
-/* ========================================
-   SHARED CARD STYLES
-======================================== */
-
-.service-card {
-  position: relative;
-  display: block;
-  min-width: 0;
-  overflow: hidden;
-  border-radius: 20px;
-  text-decoration: none;
-  isolation: isolate;
+.services__column {
+  border-top: 3px solid #0e2747;
+  padding-top: 20px;
+  scroll-margin-top: 110px;
 }
 
-.service-card__arrow {
-  position: absolute;
-  top: 20px;
-  right: 20px;
-  z-index: 5;
-
-  width: 44px;
-  height: 44px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  background-color: #F2B705;
-  color: #0E2747;
-
-  border-radius: 50%;
-
-  font-family: 'Manrope', sans-serif;
-  font-size: 23px;
-  font-weight: 600;
-
-  transition: transform 300ms ease;
-}
-
-.service-card:hover .service-card__arrow {
-  transform: rotate(-45deg);
-}
-
-/* All service images */
-
-.service-card img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 300ms ease;
-}
-
-.service-card:hover img {
-  transform: scale(1.04);
-}
-
-/* Image frames */
-
-.service-card__image,
-.business__image,
-.digital__image {
-  overflow: hidden;
-}
-
-/* Keyboard accessibility */
-
-.service-card:focus-visible,
-.services__all-link:focus-visible {
-  outline: 3px solid #F2B705;
-  outline-offset: 5px;
-}
-
-/* ========================================
-   1. PERSONAL BANKING
-======================================== */
-
-.service-card--personal {
-  grid-column: 1;
-  grid-row: 1 / span 2;
-
-  display: flex;
-  flex-direction: column;
-
-  background-color: #0E2747;
-}
-
-.personal__image {
-  height: 60%;
-  min-height: 0;
-  flex-shrink: 0;
-}
-
-.personal__content {
-  position: relative;
-  flex: 1;
-  min-height: 0;
-  padding: 24px 26px;
-
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-
-  background-color: #0E2747;
-  color: #FFFFFF;
-}
-
-.personal__content h3 {
-  margin: 0 0 10px;
-  padding-right: 35px;
-
-  color: #FFFFFF;
-  font-family: 'Fraunces', serif;
-  font-size: 27px;
-  font-weight: 600;
-}
-
-.personal__content p {
-  margin: 0 0 15px;
-
-  color: #FFFFFF;
-  font-family: 'Manrope', sans-serif;
-  font-size: 13px;
-  line-height: 1.7;
-}
-
-.personal__fact {
-  color: #F7F3EC;
-  font-family: 'Manrope', sans-serif;
-  font-size: 12px;
-  font-weight: 800;
-}
-
-/* ========================================
-   2. LOANS
-======================================== */
-
-.service-card--loans {
-  grid-column: 2;
-  grid-row: 1;
-
-  display: flex;
-  align-items: center;
-
-  background-color: #0E2747;
-  color: #FFFFFF;
-}
-
-.loans__content {
-  position: relative;
-  z-index: 2;
-
-  width: 65%;
-  height: 100%;
-  padding: 25px;
-
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.loans__highlight {
-  color: #F7F3EC;
-  font-family: 'Fraunces', serif;
-  font-size: clamp(48px, 4vw, 65px);
-  font-weight: 600;
-  line-height: 1;
-}
-
-.loans__label {
-  margin-top: 6px;
-  margin-bottom: 18px;
-  color: #F7F3EC;
-  font-family: 'Manrope', sans-serif;
-  font-size: 10px;
-}
-
-.loans__content h3 {
+.services h3 {
   margin: 0 0 8px;
-  color: #FFFFFF;
-  font-family: 'Fraunces', serif;
-  font-size: 23px;
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: 700;
+  color: #0e2747;
 }
 
-.loans__content p {
-  max-width: 230px;
+.services__column p {
+  margin: 0 0 16px;
+  min-height: 48px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555555;
+}
+
+.services__column ul {
   margin: 0;
-  color: #FFFFFF;
-  font-family: 'Manrope', sans-serif;
-  font-size: 11px;
-  line-height: 1.7;
+  padding: 0;
+  list-style: none;
 }
 
-.loans__image {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  width: 38%;
-  height: 85%;
-  overflow: hidden;
-  border-radius: 50% 50% 0 0 / 25% 25% 0 0;
+.services__column li {
+  padding: 11px 0;
+  border-top: 1px solid #e3e6ea;
+  font-size: 15px;
+  color: #222222;
 }
-
-.loans__image img {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: cover;
-}
-
-/* ========================================
-   3. BUSINESS BANKING
-======================================== */
-
-.service-card--business {
-  grid-column: 3;
-  grid-row: 1;
-
-  background-color: #3F5B3A;
-  color: #FFFFFF;
-}
-
-.business__content {
-  position: relative;
-  z-index: 2;
-
-  width: 60%;
-  height: 100%;
-
-  padding: 30px 15px 30px 25px;
-
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.business__content h3 {
-  margin: 0 0 12px;
-  padding-right: 10px;
-
-  color: #FFFFFF;
-  font-family: 'Fraunces', serif;
-  font-size: 24px;
-  font-weight: 600;
-  line-height: 1.15;
-}
-
-.business__content p {
-  margin: 0;
-
-  color: #FFFFFF;
-  font-family: 'Manrope', sans-serif;
-  font-size: 12px;
-  line-height: 1.8;
-}
-
-.business__image {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-
-  width: 40%;
-  height: 82%;
-
-  border-radius: 50% 50% 0 0 / 24% 24% 0 0;
-}
-
-/* ========================================
-   4. DIGITAL BANKING
-======================================== */
-
-.service-card--digital {
-  grid-column: 2 / span 2;
-  grid-row: 2;
-
-  display: flex;
-  align-items: stretch;
-
-  background-color: #3F5B3A;
-  color: #FFFFFF;
-}
-
-.digital__content {
-  position: relative;
-  z-index: 2;
-
-  width: 50%;
-  min-width: 0;
-  padding: 25px 30px;
-
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.digital__highlight {
-  color: #F7F3EC;
-  font-family: 'Fraunces', serif;
-  font-size: clamp(55px, 6vw, 80px);
-  font-weight: 600;
-  line-height: 0.95;
-  letter-spacing: -2px;
-}
-
-.digital__label {
-  margin-top: 7px;
-  margin-bottom: 14px;
-
-  color: #F7F3EC;
-  font-family: 'Manrope', sans-serif;
-  font-size: 11px;
-  font-weight: 600;
-}
-
-.digital__content h3 {
-  margin: 0 0 8px;
-
-  color: #FFFFFF;
-  font-family: 'Fraunces', serif;
-  font-size: 23px;
-  font-weight: 600;
-}
-
-.digital__content p {
-  max-width: 340px;
-  margin: 0;
-
-  color: #FFFFFF;
-  font-family: 'Manrope', sans-serif;
-  font-size: 12px;
-  line-height: 1.7;
-}
-
-.digital__image {
-  width: 50%;
-  min-width: 0;
-  height: 100%;
-
-  border-radius: 0 20px 20px 0;
-}
-
-.digital__image img {
-  object-position: center;
-}
-
-/* ========================================
-   TABLET RESPONSIVENESS
-======================================== */
 
 @media (max-width: 1024px) {
   .services__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: repeat(2, 300px) 300px;
-  }
-
-  .service-card--personal {
-    grid-column: 1;
-    grid-row: 1 / span 2;
-  }
-
-  .service-card--loans {
-    grid-column: 2;
-    grid-row: 1;
-  }
-
-  .service-card--business {
-    grid-column: 2;
-    grid-row: 2;
-  }
-
-  .service-card--digital {
-    grid-column: 1 / span 2;
-    grid-row: 3;
-  }
-
-  .services__header h2 {
-    font-size: 42px;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-/* ========================================
-   MOBILE RESPONSIVENESS
-======================================== */
-
 @media (max-width: 600px) {
   .services {
-    padding: 75px 6% 85px;
+    padding: 48px 0;
   }
 
-  .services__header {
-    align-items: flex-start;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-bottom: 28px;
-  }
-
-  .services__header h2 {
-    max-width: 300px;
-    font-size: 36px;
-  }
-
-  .services__all-link {
-    margin-top: 0;
-    font-size: 12px;
+  .services__container {
+    padding: 0 20px;
   }
 
   .services__grid {
     grid-template-columns: 1fr;
-    grid-template-rows: none;
-    gap: 16px;
   }
 
-  .service-card--personal,
-  .service-card--loans,
-  .service-card--business,
-  .service-card--digital {
-    grid-column: 1;
-    grid-row: auto;
-    height: 360px;
-  }
-
-  /* Personal Banking */
-
-  .service-card--personal {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .personal__image {
-    height: 60%;
-  }
-
-  .personal__content {
-    padding: 16px 20px;
-  }
-
-  .personal__content h3 {
-    font-size: 23px;
-    margin-bottom: 5px;
-  }
-
-  .personal__content p {
-    font-size: 11px;
-    margin-bottom: 7px;
-  }
-
-  .personal__fact {
-    font-size: 11px;
-  }
-
-  /* Loans */
-
-  .service-card--loans {
-    padding: 25px;
-  }
-
-  .loans__highlight {
-    font-size: 65px;
-  }
-
-  .loans__content {
-    width: 65%;
-    padding: 20px;
-  }
-
-  .loans__image {
-    width: 38%;
-    height: 80%;
-  }
-
-  /* Business Banking */
-
-  .business__content {
-    width: 60%;
-    padding: 25px 12px 25px 20px;
-  }
-
-  .business__content h3 {
-    font-size: 22px;
-  }
-
-  .business__content p {
-    font-size: 11px;
-  }
-
-  .business__image {
-    width: 40%;
-    height: 80%;
-  }
-
-  /* Digital Banking */
-
-  .service-card--digital {
-    flex-direction: column;
-  }
-
-  .digital__image {
-    order: -1;
-    width: 100%;
-    height: 45%;
-    flex-shrink: 0;
-
-    border-radius: 20px 20px 0 0;
-  }
-
-  .digital__content {
-    width: 100%;
-    height: 55%;
-    padding: 12px 20px;
-
-    justify-content: center;
-  }
-
-  .digital__highlight {
-    font-size: 45px;
-  }
-
-  .digital__label {
-    margin-top: 3px;
-    margin-bottom: 5px;
-    font-size: 10px;
-  }
-
-  .digital__content h3 {
-    font-size: 21px;
-    margin-bottom: 4px;
-  }
-
-  .digital__content p {
-    font-size: 10px;
-    line-height: 1.5;
-  }
-
-  /* Card arrows */
-
-  .service-card__arrow {
-    width: 40px;
-    height: 40px;
-    top: 15px;
-    right: 15px;
-  }
-}
-
-/* ========================================
-   ACCESSIBILITY: REDUCED MOTION
-======================================== */
-
-@media (prefers-reduced-motion: reduce) {
-  .service-card img,
-  .service-card__arrow,
-  .services__all-link span {
-    transition: none;
-  }
-
-  .service-card:hover img,
-  .service-card:hover .service-card__arrow,
-  .services__all-link:hover span {
-    transform: none;
+  .services__column p {
+    min-height: 0;
   }
 }
